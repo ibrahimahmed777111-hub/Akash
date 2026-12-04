@@ -1,0 +1,6 @@
+{
+  "name": "আকাশ স্ক্যানার প্রো",
+  "description": "বাংলাদেশি জন্ম নিবন্ধন সনদ ও এনআইডি (NID) স্মার্ট OCR স্ক্যানার — Gemini AI ও অফলাইন স্ক্যান, ম্যাক্রো জুম ভেরিফিকেশন, ফ্যামিলি ব্যাচ মোড এবং স্ক্যান হিস্ট্রি।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

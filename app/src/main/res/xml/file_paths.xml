@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="scanner_camera_cache"
+        path="camera/" />
+    <cache-path
+        name="scanner_export_cache"
+        path="exports/" />
+</paths>

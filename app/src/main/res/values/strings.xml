@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">আকাশ স্ক্যানার প্রো</string>
+    <string name="app_title_full">আকাশ স্মার্ট স্ক্যানার প্রো</string>
+    <string name="app_credit">✨ Made by আকাশ from Bhararia</string>
+    <string name="app_footer">Made by আকাশ from Bhararia • ভাড়ারিয়া, মানিকগঞ্জ সদর • ১০০% প্রাইভেট স্ক্যানার</string>
+
+    <string name="mode_gemini_ai">⚡ Gemini 4 AI</string>
+    <string name="mode_offline">📴 অফলাইন</string>
+    <string name="mode_ai_status">🔒 AI স্ট্যাটাস</string>
+
+    <string name="scan_type_single">👤 ১ জন</string>
+    <string name="scan_type_family">👨‍👩‍👧‍👦 ফ্যামিলি (একাধিক জন)</string>
+    <string name="upload_prompt_title">📸 ছবি বা PDF দিন — অটো স্ক্যান!</string>
+    <string name="upload_desc_single">১টি ছবি দিলেই সাথে সাথেই অটো স্ক্যান হবে</string>
+    <string name="upload_desc_family">একসাথে ৫–১০ জন ফ্যামিলি মেম্বারের ছবি দিন বা তুলুন — সিরিয়াল অনুযায়ী সাজবে!</string>
+
+    <string name="btn_upload_file">ছবি / PDF আপলোড</string>
+    <string name="btn_camera">ক্যামেরা</string>
+    <string name="btn_fast_scan">⚡ ফাস্ট স্ক্যান</string>
+    <string name="btn_deep_scan">🎯 ডিপ স্ক্যান</string>
+    <string name="btn_clear">🧹 ক্লিয়ার</string>
+    <string name="crop_zoom_badge">✂️ ক্রপ/জুম</string>
+
+    <string name="family_list_title">👨‍👩‍👧‍👦 ফ্যামিলি তালিকা (সিরিয়াল অনুযায়ী)</string>
+    <string name="btn_copy_all_family">📑 সবার তথ্য কপি</string>
+    <string name="btn_toggle_all">📂 সব খুলুন/বন্ধ</string>
+    <string name="btn_save_txt">⬇️ সেভ (.txt)</string>
+    <string name="btn_clear_family">🧹 তালিকা মুছুন</string>
+
+    <string name="single_results_title">📋 সাজানো তথ্য</string>
+    <string name="default_doc_type">ডকুমেন্ট</string>
+    <string name="btn_copy_all">📑 সব কপি</string>
+    <string name="btn_add_field">➕ ঘর যোগ</string>
+    <string name="btn_copy">📋 Copy</string>
+    <string name="btn_copied">✅ কপি!</string>
+    <string name="raw_summary_title">📝 সম্পূর্ণ সারসংক্ষেপ</string>
+    <string name="btn_line_by_line">📃 লাইন বাই লাইন</string>
+    <string name="btn_copy_raw">📋 পুরো টেক্সট কপি</string>
+    <string name="raw_summary_hint">সব তথ্য এখানে একসাথে দেখা যাবে...</string>
+
+    <string name="history_title">🕒 পূর্বের স্ক্যান হিস্ট্রি</string>
+    <string name="btn_clear_history">🗑️ মুছুন</string>
+    <string name="history_empty">এখনও কোনো স্ক্যান সেভ হয়নি।</string>
+    <string name="btn_open_history">📂 খুলুন</string>
+
+    <string name="crop_instruction">✂️ শুধু নম্বর বা কার্ডের অংশটুকু টেনে সিলেক্ট করে স্ক্যান করুন</string>
+    <string name="btn_apply_crop">✅ এই অংশটি স্ক্যান করুন</string>
+    <string name="btn_reset_crop">🔄 সিলেকশন মুছুন</string>
+    <string name="btn_close">❌ বন্ধ</string>
+
+    <string name="ai_status_title">🔑 Gemini 4 AI (Firebase AI Logic)</string>
+    <string name="ai_status_ready">✅ Firebase AI Logic সক্রিয় — কোনো API Key ছাড়াই সরাসরি কাজ করবে</string>
+    <string name="ai_status_desc">এই অ্যাপটি Firebase App Check এবং Firebase AI Logic দিয়ে সুরক্ষিতভাবে সংযুক্ত। তাই আলাদা কোনো Gemini API Key দেওয়ার প্রয়োজন নেই। ইন্টারনেট না থাকলে উপরের "অফলাইন" মোড ব্যবহার করতে পারবেন।</string>
+
+    <string name="camera_permission_denied">ক্যামেরা ব্যবহারের অনুমতি দেওয়া হয়নি। অনুগ্রহ করে সেটিংস থেকে অনুমতি দিন অথবা গ্যালারি থেকে ছবি দিন।</string>
+    <string name="toast_copied">✅ কপি হয়েছে!</string>
+    <string name="cd_scanner_logo">আকাশ স্মার্ট স্ক্যানার আইকন</string>
+    <string name="cd_header_banner">স্ক্যানার হেডার ব্যানার</string>
+    <string name="cd_remove_image">ছবি সরান</string>
+    <string name="cd_macro_strip">নম্বর বা তারিখ জুম প্রিভিউ</string>
+</resources>
